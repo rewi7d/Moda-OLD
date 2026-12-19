@@ -1,5 +1,5 @@
-# Moda
-WIP Open Source Samsung Monte (and other shp devices) user interface made in flash player
+# The old 'Moda' ui test for SHP. the current Moda project is a custom os written from scratch. unrelated to it. https://github.com/openlyano/moda
+Unfinished and never to be finished Open Source Samsung Monte (and other shp devices) user interface made in flash player
 
 # How to use?
 on a cfw flashed Samsung Monte or similiar, put the RES folder located in /FlashSource into the Root of the Flash.
